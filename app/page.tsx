@@ -8,7 +8,7 @@ const TARGET_TIME = new Date("2026-01-01T00:00:00+05:30").getTime();
 
 export default function Home() {
   const [timeLeft, setTimeLeft] = useState<number>(0);
-  const [unlocked, setUnlocked] = useState(true);
+  const [unlocked, setUnlocked] = useState(false);
   const router = useRouter();
   const { playMusic } = useMusic();
 
